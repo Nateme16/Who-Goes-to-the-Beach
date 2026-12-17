@@ -1,0 +1,10 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+
+# Data and results are not tracked
+data/
+output/
+results_*/
