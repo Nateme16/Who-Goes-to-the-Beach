@@ -11,7 +11,7 @@ This repository contains code only. No data, results, or API keys are included.
 | Script | Purpose |
 | --- | --- |
 | [`CombineOrigins_March2026.R`](CombineOrigins_March2026.R) | Combines Placer.ai origin CSVs, builds the county/bay beach groupings (`POI`), and writes `combined_origins_withCountygroups_March2026.csv`. |
-| [`WhoGoesToTheBeach.R`](WhoGoesToTheBeach.R) | Main analysis: visitor origins, ACS demographics, disadvantaged-community (SB 535) shares, tables, Sankey diagram, and optional GIS exports. |
+| [`WhoGoesToTheBeach.R`](WhoGoesToTheBeach.R) | Main analysis: visitor origins, ACS demographics, disadvantaged-community (SB 535) shares, tables, and optional GIS exports. |
 
 Run `CombineOrigins_March2026.R` first, then `WhoGoesToTheBeach.R`.
 
@@ -34,7 +34,7 @@ where `entity_name` is the beach/segment name (e.g. `Santa_Cruz_County_Beaches`)
 
 ## Requirements
 
-R with these packages: `dplyr`, `readr`, `ggplot2`, `sf`, `tidycensus`, `tidyr`, `matrixStats`, `networkD3`, `htmlwidgets`.
+R with these packages: `dplyr`, `readr`, `ggplot2`, `sf`, `tidycensus`, `tidyr`, `matrixStats`. 
 
 ## Configuration
 
